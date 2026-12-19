@@ -112,6 +112,8 @@ figcaption{padding:.7rem .9rem;font-size:.92rem}
 .rodape{background:var(--marrom);color:var(--bege);text-align:center;padding:2.5rem 0 5rem}
 .rodape img{margin:0 auto .8rem}
 .mini{font-size:.85rem;opacity:.7;margin-top:.3rem}
+.credito a{color:var(--bege);font-weight:700;text-decoration:none;border-bottom:1px dotted currentColor}
+.credito a:hover{color:#fff}
 
 /* whatsapp flutuante */
 .wa-flutuante{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:30;transition:transform .15s}
