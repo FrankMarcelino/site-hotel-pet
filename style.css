@@ -63,7 +63,7 @@ h1 em{font-style:normal;color:var(--terracota)}
 /* sobre */
 .sobre{padding:5rem 0}
 .sobre-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
-.sobre-foto img{border-radius:var(--raio);box-shadow:var(--sombra);aspect-ratio:3/4;object-fit:cover;width:100%;rotate:-2deg}
+.sobre-foto img{border-radius:var(--raio);box-shadow:var(--sombra);aspect-ratio:1;object-fit:cover;width:100%;rotate:-2deg}
 .sobre p{margin-bottom:1rem}
 .assina{font-family:"Fredoka";font-weight:600;color:var(--terracota-esc);font-size:1.15rem}
 
